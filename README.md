@@ -91,7 +91,7 @@ chmod +x plugin-3x4.py
 👤 **William de O. Silva**  
 📧 **will1788.dev@gmail.com**  
 🔗 [GitHub @will1788](https://github.com/will1788)  
-🔗 [LinkedIn](https://www.linkedin.com/in/william-de-oliveira-silva-b41618357)
+🔗 [LinkedIn](https://www.linkedin.com/in/will-os913/)
 
 ---
 
