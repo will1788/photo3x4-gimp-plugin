@@ -2,7 +2,7 @@
 
 **Autor:** William de O. Silva ([will1788](https://github.com/will1788))  
 **Licença:** [MIT License](#licença)  
-**LinkedIn:** [linkedin.com/in/william-de-oliveira-silva-b41618357](https://www.linkedin.com/in/william-de-oliveira-silva-b41618357)
+**LinkedIn:** [linkedin.com/in/will-os913/](https://www.linkedin.com/in/will-os913/)
 
 ---
 
